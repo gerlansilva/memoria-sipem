@@ -285,7 +285,8 @@ const IES_EXTRA = {
   'universidade estadual de santa cruz': 'UESC',
   'universidade do estado do para': 'UEPA',
   'centro universitario franciscano': 'UNIFRA',
-  'instituto federal de educacao ciencia e tecnologia goiano': 'IF Goiano'
+  'instituto federal de educacao ciencia e tecnologia goiano': 'IF Goiano',
+  'instituto federal de mato grosso do sul': 'IFMS'
 };
 const iesOne = part => {
   const original = String(part).trim();
@@ -335,7 +336,7 @@ const III_FILES = ['iii-2006.json', 'iii-2006-gt07-gt12-catalogo-provisorio.json
 const extraFiles = [...VII_FILES, ...II_FILES, ...IV_FILES, ...III_FILES];
 
 // A versão do catálogo acompanha a atualização dos índices; o parâmetro evita cache antigo no GitHub Pages.
-const catalogVersion = 'iii-gt07-gt12-94-pdfs-20261103';
+const catalogVersion = 'correcoes-duplicados-autoria-20261206';
 const loadJSON = async file => {
   const response = await fetch('data/' + file + '?v=' + catalogVersion, { cache: 'no-store' });
   if (!response.ok) throw Error('Não foi possível carregar ' + file + ' (' + response.status + ')');

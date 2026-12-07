@@ -158,11 +158,12 @@
     "keywords": [],
     "drivePdf": "https://drive.google.com/file/d/1RIrlGJfbve7Im0Fv9m3EDap67o-ow-iy/view?usp=drivesdk",
     "sourceFileName": "II_SIPEM_GT07_trabalho_026.pdf",
-    "metadataStatus": "OCR revisado (Tesseract, português); conferir no original",
-    "keywordStatus": "Sem palavras-chave identificadas no PDF",
+    "metadataStatus": "Título, dois autores, UFRN e resumo conferidos no Livro de Resumos oficial da SBEM, p.112; palavras-chave não identificadas na transcrição da obra",
+    "keywordStatus": "Não identificadas na transcrição do Livro de Resumos oficial; requer conferência final visual",
     "type": "Resumo",
-    "abstractStatus": "Resumo extraído do PDF (primeiro bloco após a autoria); conferir no original",
-    "authorStatus": "Autoria extraída do PDF; instituições por posição, conferir"
+    "abstractStatus": "Conferido no Livro de Resumos oficial, p.112",
+    "authorStatus": "Dois autores confirmados no Livro de Resumos oficial, p.112",
+    "verifiedAgainst": "Livro de Resumos oficial da SBEM, p.112 (conferência herdada do registro II-2003-GT07-001)"
   },
   {
     "id": "II-2003-GT07-027",
@@ -303,31 +304,6 @@
     "type": "Resumo",
     "abstractStatus": "Resumo extraído do PDF; conferir no original",
     "authorStatus": "Autoria extraída do PDF; instituições por posição, conferir"
-  },
-  {
-    "id": "II-2003-GT07-001",
-    "edition": 2,
-    "year": 2003,
-    "gt": "GT07",
-    "section": "GT07 — Formação de professores que ensinam Matemática",
-    "title": "Trigonometria: dificuldades dos professores de Matemática do ensino fundamental",
-    "authors": [
-      "Arlete de Jesus Brito (UFRN)",
-      "Bernadete Barbosa Morey (UFRN)"
-    ],
-    "institutions": [
-      "UFRN"
-    ],
-    "abstract": "Trabalhando no Curso de Licenciatura em Matemática, nossa prática profissional dentro e fora da sala de aula nos apontou a necessidade de instituir um curso de extensão direcionado aos professores de Matemática do ensino fundamental. Durante a realização do curso de extensão (cuja ementa incluía os tópicos Sistemas de Numeração e Operações Aritméticas, Álgebra, Geometria e Trigonometria), foi feita uma pesquisa com os mesmos professores do curso com o objetivo de investigar os conhecimentos dos professores acerca de conceitos de geometria e trigonometria e também investigar como o ensino destes conceitos vem sendo proposto nos livros didáticos das últimas quatro décadas. Dos cinquenta professores participantes do curso foram selecionados oito através de uma amostra aleatória e acompanhados durante o desenvolvimento das atividades de geometria e trigonometria. Foram apontadas e analisadas dificuldades dos professores de ensino fundamental referente aos temas alturas de triângulos, simetria, semelhança e trigonometria no triângulo retângulo e no círculo trigonométrico. O artigo proposto dá ênfase aos aspectos da pesquisa relacionados aos conceitos trigonométricos.",
-    "keywords": [],
-    "drivePdf": "https://drive.google.com/file/d/1NHnbGKxc2_2uzfb8fD4R7CxxlYdHcA4u/view?usp=drivesdk",
-    "sourceFileName": "II_SIPEM_GT07_trabalho_001.pdf",
-    "metadataStatus": "Título, dois autores, UFRN e resumo conferidos no Livro de Resumos oficial da SBEM, p.112; palavras-chave não identificadas na transcrição da obra",
-    "keywordStatus": "Não identificadas na transcrição do Livro de Resumos oficial; requer conferência final visual",
-    "type": "Resumo",
-    "abstractStatus": "Conferido no Livro de Resumos oficial, p.112",
-    "authorStatus": "Dois autores confirmados no Livro de Resumos oficial, p.112",
-    "pdfStatus": "PDF sem conteúdo de trabalho (capa de seção)"
   },
   {
     "id": "II-2003-GT07-002",
@@ -772,7 +748,8 @@
     "section": "GT07 — Formação de professores que ensinam Matemática",
     "title": "Um estudo sobre pesquisas de grupos colaborativos na formação de professores de Matemática Grupo de Estudo e Pesquisa sobre Formação de Professores de Matemática (FE/Unicamp)",
     "authors": [
-      "Adair Mendes Nacarato (USF) « Cármen Lúcia B. Passos (DME/UFSCar)",
+      "Adair Mendes Nacarato (USF)",
+      "Cármen Lúcia B. Passos (DME/UFSCar)",
       "Celi Aparecida E. Lopes (UNICAMP)",
       "Eleonora Dantas (Escola do Sítio)",
       "Luciana Parente Rocha (UNICAMP)",
