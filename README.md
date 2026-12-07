@@ -24,7 +24,7 @@ A busca é instantânea e funciona inteiramente no navegador.
 - `scripts/`: importadores reproduzíveis das páginas oficiais;
 - PDFs: armazenados externamente no Google Drive, mantendo também o link da fonte oficial.
 
-O acervo reúne 1.251 registros indexados de sete edições. As edições III (2006) e IV (2009) são consultadas na fonte oficial.
+O acervo reúne 1.642 registros indexados das nove edições (I: 105, II: 170, III: 203, IV: 199, V: 149, VI: 47, VII: 225, VIII: 226, IX: 318). O VI SIPEM (2015) tem 47 dos 169 trabalhos oficiais. As correções de 2026-12-06 estão em `auditoria/correcoes-2026-12-06.md`.
 
 ## Publicação no GitHub Pages
 

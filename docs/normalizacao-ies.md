@@ -103,3 +103,7 @@ Foram corrigidos provisoriamente três campos de título, separando nomes já re
 O registro II-2003-GT04-010 tem `José Garcia Martins` no título mas apenas `Silvia Dias Alcântara Machado` na autoria. **Não corrigir automaticamente**: cabe verificar se o nome faltante é segundo autor, organizador, contato ou ruído de extração.
 
 A lista integral para inspeção e a política de verificação estão em `auditoria/ii-sipem-2003-revisao.csv` e `auditoria/protocolo-ii-sipem.md`.
+
+## Correção de 2026-12-06
+- "Instituto Federal de Mato Grosso do Sul" era reconhecido como IFMT pelo prefixo "Instituto Federal de Mato Grosso". Foi acrescentada a entrada IFMS, que tem prioridade por ser mais longa.
+- Afiliações sem IES identificada: `auditoria/afiliacoes-nao-resolvidas-2026-12-06.csv`.

@@ -1,0 +1,7 @@
+﻿acao,registro,arquivo,detalhe
+removido (duplicado),I-2000-GT07-022,data/acervo.json,mesmo trabalho de I-2000-GT04-004 (listado também no GT07); link do outro PDF guardado em alternateDrivePdf
+autoria corrigida,VIIISIPEM-2021-GT15-382053,data/acervo.json,"removido item ""Desconhecido4211"" (marcador de importação, não é pessoa)"
+autoria corrigida,II-2003-GT04-015,data/ii-2003-gt04.json,"item ""Tânia Cristina B. Cabral e Roberto R. Baldino (UERGS)"" separado em dois autores"
+autoria corrigida,II-2003-GT07-018,data/ii-2003-gt07.json,"item ""Adair Mendes Nacarato (USF) « Cármen Lúcia B. Passos (DME/UFSCar)"" separado em dois autores"
+removido (duplicado),II-2003-GT07-001,data/ii-2003-gt07.json,mesmo trabalho de II-2003-GT07-026; o PDF de 001 é capa de seção; conferência do Livro de Resumos (p.112) transferida para 026
+removido (duplicado),III-2006-GT05-013,data/iii-2006.json,"o próprio registro informa ""Segunda captura do mesmo trabalho (GT05-012)""; link do outro PDF em alternateDrivePdf"
